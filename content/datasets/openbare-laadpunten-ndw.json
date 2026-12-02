@@ -1,0 +1,140 @@
+{
+  "slug": "openbare-laadpunten-ndw",
+  "naam": "Openbare laadpunten Nederland",
+  "leverancier": "ndw",
+  "thema": "geo",
+  "beschrijving": "Alle openbaar toegankelijke laadpunten in Nederland met locatie, exploitant, type connector, maximaal vermogen en het aantal connectoren dat op dit moment vrij is. NDW brengt de gegevens van de laadpuntexploitanten samen in het platform DOT-NL en publiceert een landelijk GeoJSON-bestand plus een API per gebied.",
+  "frequentie": "minuut",
+  "frequentieLabel": "landelijk bestand elke paar minuten vernieuwd",
+  "formaat": "Bestand",
+  "toegang": "open",
+  "sinds": 2025,
+  "eenheid": "aantal",
+  "laatstBijgewerkt": "2026-12-02",
+  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
+  "bronUrl": "https://opendata.ndw.nu/",
+  "documentatieUrl": "https://docs.ndw.nu/data-uitwisseling/interface-beschrijvingen/dafne-api/dafne_api_consumer_pull/",
+  "licentie": {
+    "naam": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl"
+  },
+  "velden": [
+    {
+      "naam": "id",
+      "type": "tekst",
+      "betekenis": "Unieke sleutel van het laadpunt"
+    },
+    {
+      "naam": "geometry.coordinates",
+      "type": "GeoJSON-punt",
+      "betekenis": "Locatie als [lengtegraad, breedtegraad] in EPSG:4326"
+    },
+    {
+      "naam": "address",
+      "type": "tekst",
+      "betekenis": "Adres van het laadpunt"
+    },
+    {
+      "naam": "cpo_id",
+      "type": "tekst",
+      "betekenis": "Sleutel van de laadpuntexploitant (CPO) die het laadpunt aanlevert"
+    },
+    {
+      "naam": "country",
+      "type": "tekst",
+      "betekenis": "ISO-3166 alpha-3 landcode van de exploitant die het laadpunt bezit"
+    },
+    {
+      "naam": "owner_name",
+      "type": "tekst",
+      "betekenis": "Eigenaar van het laadpunt; kan leeg zijn"
+    },
+    {
+      "naam": "operator_name",
+      "type": "tekst",
+      "betekenis": "Exploitant van het laadpunt; kan leeg zijn"
+    },
+    {
+      "naam": "suboperator_name",
+      "type": "tekst",
+      "betekenis": "Onderliggende exploitant; kan leeg zijn"
+    },
+    {
+      "naam": "last_updated",
+      "type": "datum-tijd (UTC)",
+      "betekenis": "Moment waarop dit laadpunt voor het laatst is bijgewerkt"
+    },
+    {
+      "naam": "availabilities",
+      "type": "lijst",
+      "betekenis": "Een regel per combinatie van connectoreigenschappen op deze locatie; kan leeg zijn"
+    },
+    {
+      "naam": "availabilities[].total",
+      "type": "geheel getal",
+      "betekenis": "Totaal aantal connectoren met deze combinatie van eigenschappen"
+    },
+    {
+      "naam": "availabilities[].available",
+      "type": "geheel getal",
+      "betekenis": "Aantal van die connectoren dat op dit moment vrij is"
+    },
+    {
+      "naam": "availabilities[].power_max",
+      "type": "getal",
+      "betekenis": "Maximaal vermogen; de specificatie noemt kW, de gepubliceerde waarden staan in W"
+    },
+    {
+      "naam": "availabilities[].power_type",
+      "type": "tekst",
+      "betekenis": "Soort stroom: AC1, AC2, AC2_SPLIT, AC3 of DC"
+    },
+    {
+      "naam": "availabilities[].connector_type",
+      "type": "tekst",
+      "betekenis": "Type connector volgens de OCPI-lijst, zoals IEC_62196_T2 of CHADEMO"
+    },
+    {
+      "naam": "availabilities[].connector_format",
+      "type": "tekst",
+      "betekenis": "CABLE (vaste kabel) of SOCKET (stopcontact)"
+    },
+    {
+      "naam": "availabilities[].tariff_ids",
+      "type": "lijst tekst",
+      "betekenis": "Sleutels van de tarieven die bij deze connectoren horen; de tarieven zelf staan in het OCPI-tariefbestand"
+    }
+  ],
+  "beperkingen": [
+    "NDW stelt zijn open data beschikbaar onder de Creative Commons Zero (CC0 1.0) licentie. Bronvermelding is niet verplicht maar wordt door NDW gewaardeerd. Gelezen in de gebruiksvoorwaarden op docs.ndw.nu op 2 december 2026.",
+    "Diezelfde voorwaarden houden ruimte voor afwijkende voorwaarden per dataset, die dan voorgaan. Bij dit bestand staat geen afwijkende voorwaarde vermeld.",
+    "NDW levert de data 'as is', aanvaardt geen aansprakelijkheid en staat niet in voor volledigheid, juistheid, actualiteit of beschikbaarheid.",
+    "Er is geen historie. De FAQ van DOT-NL zegt dat er geen historische database voor deze datastroom is ingericht; elke download is dus een momentopname.",
+    "De laadpuntexploitanten zijn de bronhouders en verantwoordelijk voor de kwaliteit. NDW bewerkt de OCPI-data niet; de GeoJSON is wel een door NDW gemaakte samenvatting daarvan.",
+    "Het veld power_max is in de OpenAPI-specificatie beschreven als vermogen in kW, maar de gepubliceerde waarden zijn in W: veelvoorkomende waarden zijn 11040, 17250 en 22080. Die tegenspraak is bij NDW niet opgehelderd.",
+    "In het bestand van 2 december 2026 is de hoogste waarde voor power_max 120000000. Dat is geen reëel laadvermogen, dus het bestand bevat uitschieters.",
+    "Het veld country is de landcode van de exploitant, niet van de locatie. Op 2 december 2026 stond bij 9 van de 76.271 locaties BEL, DEU of AUT, terwijl alle locaties in Nederland horen te liggen.",
+    "Het bestand van 2 december 2026 bevatte 76.271 locaties, 195.032 connectoren en 52 verschillende exploitanten.",
+    "Het veld sinds staat op 2025 omdat de FAQ van DOT-NL de gedelegeerde en uitvoeringshandelingen bij de Europese AFIR-verordening per 14 april 2025 van kracht verklaart.",
+    "Wanneer NDW de bestanden voor het eerst publiceerde staat niet in de documentatie. Het veld sinds is dus geen begin van een meting.",
+    "De API per gebied op dotnl.ndw.nu kent limieten: maximaal 1,0 graad in het kwadraat per bounding box, maximaal 1000 features per pagina en maximaal 10 verzoeken per seconde. Daarboven volgt HTTP 429.",
+    "NDW meldt dat deze API's nog in ontwikkeling zijn en dat de specificaties kunnen wijzigen. Per 16 november 2026 is de eigenschap 'open' verwijderd omdat die onjuist werd gevuld.",
+    "De aanlevering gaat nu in OCPI 2.2.1. NDW kondigt een uitlevering in DATEX II aan en een overstap naar OCPI 2.3; de velden hier kunnen daardoor veranderen.",
+    "Het gaat alleen om openbaar toegankelijke laadpunten. Volgens de FAQ kunnen laadpalen achter een slagboom op een bedrijventerrein of in een parkeergarage daar ook onder vallen.",
+    "Naast het GeoJSON-bestand staan op het open-dataportaal de volledige OCPI-bestanden met locaties en met tarieven. De tarieven zitten niet in de GeoJSON, alleen hun sleutels."
+  ],
+  "preview": {
+    "enabled": true,
+    "weergave": "punten"
+  },
+  "prompt": {
+    "valkuilen": [
+      "Tel niet het aantal features als aantal laadpunten: een feature is een locatie met een lijst availabilities. Het aantal laadpunten is de som van total over die lijst.",
+      "Reken power_max als watt, niet als kilowatt, ook al zegt de specificatie kW. Filter uitschieters eruit voordat je gemiddelden berekent.",
+      "Het veld available is een momentopname van wat op dit moment vrij is en verandert elke minuut. Vergelijk die niet tussen twee bestanden van verschillende tijdstippen alsof het een reeks is.",
+      "Tijdstippen in last_updated staan in UTC; zet ze om naar Nederlandse tijd voordat je een dagpatroon tekent.",
+      "Gebruik country niet om op Nederland te filteren: dat veld beschrijft de exploitant, niet de plaats van het laadpunt."
+    ]
+  },
+  "zekerheid": "midden"
+}
