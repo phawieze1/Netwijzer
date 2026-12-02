@@ -5,13 +5,13 @@
   "thema": "net",
   "beschrijving": "Landelijke kaart van de netbeheerders met de transportcapaciteit en de congestie op het elektriciteitsnet, apart voor afname en voor teruglevering. Drie lagen: een totaaloverzicht, het hoogspanningsnet van TenneT en de voedingsgebieden van de regionale netbeheerders. De brondata achter de kaart is als puntkomma-gescheiden CSV te downloaden, inclusief de geplande netuitbreidingen.",
   "frequentie": "statisch",
-  "frequentieLabel": "onregelmatig, per netbeheerder bijgewerkt",
+  "frequentieLabel": "ten minste eens per kwartaal bijgewerkt",
   "formaat": "Kaart",
   "toegang": "open",
   "sinds": 2021,
   "eenheid": "MW",
-  "laatstBijgewerkt": "2026-10-30",
-  "laatstGecontroleerd": "2026-11-25T08:29:00+01:00",
+  "laatstBijgewerkt": "2026-11-24",
+  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
   "bronUrl": "https://capaciteitskaart.netbeheernederland.nl/",
   "documentatieUrl": "https://capaciteitskaart.netbeheernederland.nl/info/algemene-info",
   "velden": [
@@ -109,24 +109,46 @@
       "naam": "projectnaam",
       "type": "tekst",
       "betekenis": "Naam of korte beschrijving van een netuitbreiding; in projecten, met kwartaal, jaar en einddatum van de verwachte oplevering"
+    },
+    {
+      "naam": "congestiegebied_afname / congestiegebied_opwek",
+      "type": "tekst",
+      "betekenis": "Het congestiegebied van TenneT waaraan een tussenstation gekoppeld kan worden, apart voor afname en voor invoeding; in tennetcongestie"
+    },
+    {
+      "naam": "gebied_id",
+      "type": "tekst",
+      "betekenis": "Het voedings- of congestiegebied waarin een netuitbreiding wordt uitgevoerd; in projecten"
+    },
+    {
+      "naam": "netbeheerder",
+      "type": "tekst",
+      "betekenis": "De netbeheerder die een netuitbreiding overziet; in projecten"
     }
   ],
   "beperkingen": [
     "De kaart is een indicatie. Netbeheer Nederland geeft geen garantie over de volledigheid, juistheid of actualiteit en u kunt er geen rechten aan ontlenen; neem bij concrete plannen eerst contact op met uw netbeheerder.",
     "Netbeheer Nederland noemt bij de kaart en bij de downloads geen licentie of hergebruikvoorwaarden, alleen een disclaimer: gebruik van de gegevens is op eigen verantwoordelijkheid. Daarom staat er hier geen licentie ingevuld.",
-    "Op 25 november 2026 stond op de pagina Algemene info nog steeds alleen die disclaimer, met als enige uitspraak over hergebruik dat een export van de brondata mogelijk is.",
+    "Op 2 december 2026 stond op de pagina Algemene info nog steeds alleen die disclaimer, met als enige uitspraak over hergebruik dat een export van de brondata mogelijk is.",
     "Het informatiemodel van Netbeheer Nederland zegt onder Voorwaarden wel: dit dataproduct wordt als open data aangeboden. Er staat geen licentienaam bij, geen hergebruikvoorwaarde en geen eis tot bronvermelding.",
+    "De hand-out Data delen voor de energietransitie van Netbeheer Nederland (V1, 6 maart 2025) zegt: \"Open dataproducten: beschikbaar o.b.v. de Creative Commons 1.0 licentie (internationale open-data licentie standaard).\"",
+    "Dat is beleid voor open dataproducten in het algemeen, geen uitspraak bij deze kaart, en \"Creative Commons 1.0\" is geen eenduidige licentienaam: zowel CC0 1.0 als CC BY 1.0 bestaan. Daarom blijft het veld licentie leeg.",
+    "De roadmap dataproducten van Netbeheer Nederland (versie 2026 Q1) merkt open en besloten dataproducten met een kleur in plaats van met tekst. Of de capaciteitskaart daar als open dataproduct staat, is uit het PDF niet af te lezen.",
     "Een toezegging zonder licentienaam is niet genoeg om het veld licentie te vullen. Dit item blijft daarom als voorbeeld gemarkeerd, ook al noemt de leverancier het zelf open data.",
-    "Er is geen vaste actualisatiefrequentie zichtbaar in de kaart. Elke netbeheerder werkt zijn eigen gegevens bij; de pagina Laatst vernieuwd geeft per netbeheerder en per gegevenssoort de datum van de laatste wijziging.",
+    "De FAQ noemt nu wel een frequentie: de kaart wordt \"tenminste één keer per kwartaal, bij grote, actuelere ontwikkelingen vaker\" bijgewerkt. Het veld frequentieLabel volgt die uitspraak.",
+    "De kaart kent geen historische reeks, dus frequentie blijft op statisch staan: elke download is een momentopname.",
+    "Elke netbeheerder werkt daarbinnen zijn eigen gegevens bij; de pagina Laatst vernieuwd geeft per netbeheerder en per gegevenssoort de datum van de laatste wijziging.",
     "Datzelfde informatiemodel noemt als beoogde actualisatie een driemaandelijkse update voor capaciteitsinformatie en werkzaamheden en een maandelijkse update voor wachtrij-informatie. De datums op Laatst vernieuwd wijken daarvan af.",
-    "De pagina Laatst vernieuwd gaf op 25 november 2026 voor alle zes gegevenssoorten dezelfde datums als een week eerder: Enexis 1 augustus 2026, TenneT 19 oktober 2026, Liander en Stedin beide 30 oktober 2026.",
-    "Het veld laatstBijgewerkt volgt de nieuwste daarvan en blijft dus op 30 oktober 2026 staan.",
+    "De pagina Laatst vernieuwd gaf op 2 december 2026: Enexis 1 augustus 2026, TenneT 19 oktober 2026, Liander en Stedin 30 oktober 2026, behalve kleurinformatie en jaartal congestie opgelost, die Stedin op 24 november 2026 vernieuwde.",
+    "Het veld laatstBijgewerkt volgt de nieuwste daarvan en staat nu op 24 november 2026.",
     "Esri Nederland publiceert de twee kaartlagen ook los in ArcGIS Online, met als vermelde verversing wekelijks en met de Esri Nederland Terms of Use. Die voorwaarden gelden voor die services, niet voor de CSV-download hier.",
     "De bronhouderlink die Esri daarbij opgeeft, data.partnersinenergie.nl, leidt door naar capaciteitskaart.netbeheernederland.nl en voegt geen voorwaarden toe.",
     "De kaart is bedoeld voor plannen die een netaansluiting groter dan 3 x 80 ampere nodig hebben.",
     "De wachtrij is exclusief klanten die alleen een aansluiting op het hoogspanningsnet van TenneT hebben, en zegt niets over hoe lang u werkelijk op capaciteit wacht. Een wachtrij van 0 kan ook op incomplete data duiden.",
-    "De velden hier komen uit Uitleg over csv-bestanden, versie 2.0 van 20 november 2024. Het export voedingsgebieden_year_granularity.csv staat nog niet in die documentatie, dus de velden daarvan zijn hier niet opgenomen.",
-    "Dat documentatiebestand wordt doorgestuurd naar een tijdelijke S3-link en kon ook bij deze controle niet opnieuw worden gelezen; de veldenlijst hier is dus niet opnieuw tegen de bron gelegd."
+    "De velden hier komen uit Uitleg over csv-bestanden, versie 2.0 van 20 november 2024. Dat bestand is op 2 december 2026 opnieuw gelezen en de veldenlijst is daarmee weer tegen de bron gelegd; er was niets gewijzigd.",
+    "Het documentatiebestand wordt doorgestuurd naar een tijdelijke S3-link. Dat lukt wel met een browsersessie en niet zonder; eerdere controles liepen daarop vast.",
+    "De kolommen van voedingsgebieden_year_granularity.csv staan nog steeds niet in die documentatie. Hun betekenis staat nergens, dus zijn ze hier niet als veld opgenomen.",
+    "De kopregel noemde op 2 december 2026 naast de bekende kolommen ook jaar, voorspelde_capaciteit_invoeding en _afname, congestie_url, jaartal_opgelost_invoeding en _afname, start, eind, kwartaal en provincie."
   ],
   "preview": {
     "enabled": false,

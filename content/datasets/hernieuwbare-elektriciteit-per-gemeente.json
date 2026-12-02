@@ -8,7 +8,7 @@
   "formaat": "Bestand",
   "toegang": "open",
   "sinds": 2010,
-  "laatstGecontroleerd": "2026-11-25T08:29:00+01:00",
+  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
   "bronUrl": "https://klimaatmonitor.databank.nl/",
   "documentatieUrl": "https://klimaatmonitor.databank.nl/content/klimaatmonitor-api",
   "beperkingen": [
@@ -24,8 +24,12 @@
     "Het nieuwste jaar in de reeks is 2024. Op welke datum RVO dat jaar toevoegde staat niet op de dashboardpagina, dus laatstBijgewerkt is leeg gelaten.",
     "De afgeleide indicator Bekende hernieuwbare elektriciteit per inwoner staat in MJ per inwoner, niet in TJ. Controleer per indicator de eenheid die boven de grafiek staat.",
     "Op data.overheid.nl staan twee registraties die naar de Klimaatmonitor verwijzen met verschillende licenties: een als CC BY 4.0 (ingediend door de gemeente Groningen) en een als publiek domein (via het Nationaal Georegister).",
-    "Geen van beide is een uitspraak van RVO zelf, en ze spreken elkaar tegen. Daarom blijft het veld licentie leeg en blijft deze dataset als voorbeeld gemarkeerd.",
-    "De registratie van de Klimaatmonitor op data.overheid.nl noemt RVO als data-eigenaar en verantwoordelijke, maar vermeldt geen licentie of gebruiksvoorwaarden."
+    "Geen van beide is een uitspraak van RVO zelf, en ze spreken elkaar tegen.",
+    "De registratie Klimaatmonitor - Database op data.overheid.nl noemt op 2 december 2026 Rijkswaterstaat als data-eigenaar en publiek domein als licentie, via het Nationaal Georegister. Weer een ander eigenaarschap dan RVO zelf meldt.",
+    "De registratie van de Klimaatmonitor op data.overheid.nl noemt RVO als data-eigenaar en verantwoordelijke, maar vermeldt geen licentie of gebruiksvoorwaarden.",
+    "RVO zegt op zijn eigen pagina over open data: \"De informatie van RVO is namelijk openbaar. U mag deze hergebruiken.\"",
+    "Bronvermelding is daar niet verplicht, \"tenzij het anders vermeld staat bij de datasets en webservices\", en beeldmateriaal is uitgezonderd.",
+    "Die uitspraak gaat over RVO-informatie in het algemeen en noemt geen licentienaam. De Klimaatmonitor bundelt daarnaast cijfers van andere registraties. Daarom blijft het veld licentie leeg en blijft deze dataset als voorbeeld gemarkeerd."
   ],
   "preview": {
     "enabled": false,

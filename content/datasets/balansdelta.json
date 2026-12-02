@@ -11,7 +11,7 @@
   "sinds": 2019,
   "eenheid": "MW",
   "laatstBijgewerkt": "2026-10-09",
-  "laatstGecontroleerd": "2026-11-25T08:29:00+01:00",
+  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
   "bronUrl": "https://www.tennet.eu/nl-en/grids-and-markets/transparency-data-netherlands/download-page-transparency",
   "documentatieUrl": "https://developer.tennet.eu/specs/balance-delta-high-res",
   "licentie": {
@@ -80,6 +80,9 @@
     "De algemene voorwaarden van de API Gateway dragen geen rechten op de gegevens over (artikel E.3) en verbieden delen of doorverkopen aan derden, tenzij de documentatie dat toestaat (artikel C.4). Het is dus geen open-datalicentie.",
     "Die voorwaarden zijn op 11 november 2026 gelezen in het PDF achter de fair use policy van het developerportaal, opgemaakt op 30 juli 2024. Ze zijn inhoudelijk ongewijzigd.",
     "Strakke verzoeklimieten: het endpoint /latest mag maximaal 1 verzoek per seconde en 10 per minuut, en geeft de laatste 30 minuten terug. Het endpoint over een tijdvak mag maximaal 8 verzoeken per dag met een tijdvak van hoogstens 4 uur.",
+    "Het developerportaal kondigt aan dat die limieten vanaf maandag 7 december exact worden toegepast. De ruime marge die het platform tot nu toe gaf vervalt; daarboven volgt HTTP 429.",
+    "Het portaal raadt aan het endpoint /latest vijf keer per minuut op te vragen, één seconde na elke verversing op de twaalfde seconde. Dat bevestigt de verversing van elke 12 seconden.",
+    "Het endpoint over een tijdvak levert JSON, CSV, XML of XLSX; /latest levert alleen JSON.",
     "Voor grote historische bestanden verwijst TenneT naar de handmatige download op de transparantiepagina, tot 100 MB per keer.",
     "TenneT publiceert de gegevens met een door TenneT instelbare vertraging.",
     "Op 25 november 2026 is het exportportaal publications.tennet.eu in een browser doorlopen. De oudste periode die je voor Balance delta en Balance delta high res kunt kiezen is november 2019; het veld sinds volgt die waarneming.",
@@ -87,7 +90,9 @@
     "Het eerder genoteerde startjaar 2018 kwam uit fase 1 en was bij geen enkele bron terug te vinden. Het is vervangen door wat het portaal werkelijk aanbiedt.",
     "In het portaal is Balance delta high res alleen per maand of per dag te exporteren. Alleen de grovere reeks Balance delta kan ook per heel jaar.",
     "De specificatiepagina van Balance Delta High Res is met een browser wel leesbaar (versie 1.5.0 van de Aether-API) en noemt geen historiebereik.",
-    "Het formulier van het exportportaal opent zonder inloggen, maar de download zelf kwam zonder browsersessie niet af. Of de bulkexport echt zonder account werkt is niet bevestigd; toegang blijft daarom op account staan."
+    "Het formulier van het exportportaal opent zonder inloggen, maar de download zelf kwam zonder browsersessie niet af. Of de bulkexport echt zonder account werkt is niet bevestigd; toegang blijft daarom op account staan.",
+    "Op 2 december 2026 weigerde de transparantiepagina van TenneT ook met een browser: Cloudflare gaf HTTP 403 met een botcontrole. Het exportportaal is deze ronde dus niet opnieuw doorlopen en het veld sinds is niet opnieuw getoetst.",
+    "De specificatiepagina van Balance Delta High Res stond op 2 december 2026 nog op versie 1.5.0 van de Aether-API, met dezelfde endpoints en limieten."
   ],
   "preview": {
     "enabled": false,
