@@ -1,0 +1,12 @@
+{
+  "slug": "2026-12-03-cbs-elektriciteit-productie-productiemiddelen",
+  "titel": "CBS vult tabel elektriciteitsproductie aan met 2025 en corrigeert het vermogen over 2015-2023",
+  "samenvatting": "Het CBS werkte de StatLine-tabel over elektriciteitsproductie, inzet van energiedragers en opgesteld vermogen bij. De cijfers over 2025 zijn toegevoegd, 2024 is herzien en nu definitief. Door betere informatie over buiten gebruik gestelde installaties paste het CBS voor 2015 tot en met 2023 vermogen en installatietype aan: een tot twee procent van het elektrische vermogen. Inzet en productie bleven gelijk.",
+  "thema": "opwek",
+  "bron": "CBS",
+  "bronUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/37823wkk",
+  "gepubliceerd": "2026-12-03",
+  "toegevoegd": "2026-12-03T07:20:00+01:00",
+  "datasets": ["elektriciteitsbalans-cbs"],
+  "zekerheid": "hoog"
+}

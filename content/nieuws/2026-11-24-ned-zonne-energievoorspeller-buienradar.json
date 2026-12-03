@@ -1,0 +1,12 @@
+{
+  "slug": "2026-11-24-ned-zonne-energievoorspeller-buienradar",
+  "titel": "Buienradar toont een zonne-energievoorspeller op basis van data van het Nationaal Energie Dashboard",
+  "samenvatting": "Buienradar heeft een zonne-energievoorspeller toegevoegd die rekent met data van het Nationaal Energie Dashboard. Per locatie laat die voor 24 uur of drie dagen vooruit zien of de opbrengst van zonnepanelen laag, gemiddeld of hoog is, bij panelen op het zuiden onder 35 graden. De eigen voorspeller van ned.nl verdwijnt begin 2027.",
+  "thema": "opwek",
+  "bron": "Nationaal Energie Dashboard",
+  "bronUrl": "https://ned.nl/nl/achtergrond/zonne-energievoorspeller-beschikbaar-bij-buienradar",
+  "gepubliceerd": "2026-11-24",
+  "toegevoegd": "2026-12-03T07:20:00+01:00",
+  "datasets": ["opwek-zon-landelijk"],
+  "zekerheid": "hoog"
+}
