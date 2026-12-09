@@ -11,7 +11,7 @@
   "sinds": 2019,
   "eenheid": "MW",
   "laatstBijgewerkt": "2026-10-09",
-  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
+  "laatstGecontroleerd": "2026-12-09T08:20:00+01:00",
   "bronUrl": "https://www.tennet.eu/nl-en/grids-and-markets/transparency-data-netherlands/download-page-transparency",
   "documentatieUrl": "https://developer.tennet.eu/specs/balance-delta-high-res",
   "licentie": {
@@ -80,19 +80,25 @@
     "De algemene voorwaarden van de API Gateway dragen geen rechten op de gegevens over (artikel E.3) en verbieden delen of doorverkopen aan derden, tenzij de documentatie dat toestaat (artikel C.4). Het is dus geen open-datalicentie.",
     "Die voorwaarden zijn op 11 november 2026 gelezen in het PDF achter de fair use policy van het developerportaal, opgemaakt op 30 juli 2024. Ze zijn inhoudelijk ongewijzigd.",
     "Strakke verzoeklimieten: het endpoint /latest mag maximaal 1 verzoek per seconde en 10 per minuut, en geeft de laatste 30 minuten terug. Het endpoint over een tijdvak mag maximaal 8 verzoeken per dag met een tijdvak van hoogstens 4 uur.",
-    "Het developerportaal kondigt aan dat die limieten vanaf maandag 7 december exact worden toegepast. De ruime marge die het platform tot nu toe gaf vervalt; daarboven volgt HTTP 429.",
+    "De aangekondigde exacte toepassing van die limieten is op maandag 7 december 2026 ingegaan. De ruime marge die het platform eerder gaf is daarmee vervallen; daarboven volgt HTTP 429.",
     "Het portaal raadt aan het endpoint /latest vijf keer per minuut op te vragen, één seconde na elke verversing op de twaalfde seconde. Dat bevestigt de verversing van elke 12 seconden.",
     "Het endpoint over een tijdvak levert JSON, CSV, XML of XLSX; /latest levert alleen JSON.",
+    "De specificatie spreekt zichzelf tegen over het maximale tijdvak: de beschrijving zegt hoogstens 4 uur, de parameter date_to zegt \"maximum range is 1 day\". Houd 4 uur aan, want dat is wat de aanbevolen aanpak voorschrijft.",
+    "Ook over het datumformaat: de parameters vragen een datum-tijd met Z voor UTC, terwijl het voorbeeld bij foutcode 422 zegt dat het formaat \"dd-mm-yyyy hh24:mi:ss\" moet zijn.",
     "Voor grote historische bestanden verwijst TenneT naar de handmatige download op de transparantiepagina, tot 100 MB per keer.",
     "TenneT publiceert de gegevens met een door TenneT instelbare vertraging.",
     "Op 25 november 2026 is het exportportaal publications.tennet.eu in een browser doorlopen. De oudste periode die je voor Balance delta en Balance delta high res kunt kiezen is november 2019; het veld sinds volgt die waarneming.",
     "Dat is geen begin van de meting maar een rollend venster van 84 maanden: ook oudere datasets als Settlement prices beginnen in het portaal bij november 2019. Het echte startjaar is door TenneT niet gedocumenteerd.",
     "Het eerder genoteerde startjaar 2018 kwam uit fase 1 en was bij geen enkele bron terug te vinden. Het is vervangen door wat het portaal werkelijk aanbiedt.",
     "In het portaal is Balance delta high res alleen per maand of per dag te exporteren. Alleen de grovere reeks Balance delta kan ook per heel jaar.",
-    "De specificatiepagina van Balance Delta High Res is met een browser wel leesbaar (versie 1.5.0 van de Aether-API) en noemt geen historiebereik.",
     "Het formulier van het exportportaal opent zonder inloggen, maar de download zelf kwam zonder browsersessie niet af. Of de bulkexport echt zonder account werkt is niet bevestigd; toegang blijft daarom op account staan.",
-    "Op 2 december 2026 weigerde de transparantiepagina van TenneT ook met een browser: Cloudflare gaf HTTP 403 met een botcontrole. Het exportportaal is deze ronde dus niet opnieuw doorlopen en het veld sinds is niet opnieuw getoetst.",
-    "De specificatiepagina van Balance Delta High Res stond op 2 december 2026 nog op versie 1.5.0 van de Aether-API, met dezelfde endpoints en limieten."
+    "Op 9 december 2026 weigerde de transparantiepagina van TenneT ook in een echte browser: Cloudflare gaf HTTP 403 met een botcontrole. De hoofdpagina publications.tennet.eu gaf HTTP 404.",
+    "Zonder werkende ingang naar het exportportaal is het veld sinds deze ronde niet opnieuw getoetst. Dat ene onbevestigde verplichte veld is de reden dat dit item als voorbeeld blijft staan met zekerheid laag.",
+    "De specificatiepagina levert de volledige OpenAPI 3.0.3-beschrijving mee in de pagina zelf. Die is op 9 december 2026 gelezen: Aether - Balance Delta High resolution, versie 1.5.0, met dezelfde twee endpoints.",
+    "Alle 16 velden hieronder staan daarin als verplicht. De CSV gebruikt er andere kolomnamen voor: Isp voor sequence, Power In Activated Afrr voor power_afrr_in, Highest Upward Regulation Price voor max_upw_regulation_price, enzovoort.",
+    "De eerste twee CSV-kolommen heten Timeinterval Start Loc en End Loc en staan in het voorbeeld zonder Z, dus in lokale tijd, terwijl de JSON UTC met Z geeft. De beschrijving noemt dat ook: UTC of lokaal, afhankelijk van de parameter.",
+    "Ook de kolomvolgorde verschilt: in de CSV staan de bijdragen van PICASSO en MARI achteraan, na de prijzen, en de laatste kolomnaam begint met een spatie.",
+    "Het CSV-voorbeeld in de specificatie is komma-gescheiden en heeft punten van één minuut, terwijl /latest elke 12 seconden ververst. De resolutie van het tijdvak-endpoint staat niet in de specificatie."
   ],
   "preview": {
     "enabled": false,
@@ -100,10 +106,13 @@
   },
   "prompt": {
     "valkuilen": [
-      "Tijdstippen komen standaard in UTC; zet ze om naar Nederlandse tijd voordat je een dagcurve tekent.",
+      "In JSON komen de tijdstippen in UTC; zet ze om naar Nederlandse tijd voordat je een dagcurve tekent.",
+      "Vraag je CSV op, dan staan de tijdstippen juist in lokale tijd: de kolommen heten Timeinterval Start Loc en End Loc en hebben geen Z. Meng CSV en JSON niet in één reeks.",
+      "De CSV gebruikt andere kolomnamen en een andere kolomvolgorde dan de JSON. Lees de kopregel in plaats van op positie te werken.",
       "In en out zijn aparte kolommen, geen plus en min. Wil je één balansdelta, trek dan out van in af in plaats van ze op te tellen.",
       "De prijsvelden kunnen leeg zijn en de afregelprijs kan negatief zijn; filter die niet weg.",
-      "De eenheid heet in het XML-antwoord MAW; dat is megawatt."
+      "De eenheid heet in het XML-antwoord MAW; dat is megawatt.",
+      "Het tijdvak-endpoint mag maximaal 8 keer per dag, met vier uur per verzoek. Een hele dag ophalen kost dus zes verzoeken; plan dat in plaats van per uur te pollen."
     ]
   },
   "zekerheid": "laag",
