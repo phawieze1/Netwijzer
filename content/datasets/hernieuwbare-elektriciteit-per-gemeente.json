@@ -3,33 +3,34 @@
   "naam": "Hernieuwbare elektriciteit per gemeente",
   "leverancier": "klimaatmonitor",
   "thema": "opwek",
-  "beschrijving": "Regionale uitsplitsing van landelijke cijfers over hernieuwbaar opgewekte elektriciteit, tot op gemeenteniveau, in terajoule en met een reeks vanaf 2010. Onderdeel van de Regionale klimaatmonitor van RVO, waaruit je een selectie met de hand als CSV of Excel exporteert.",
+  "beschrijving": "Hernieuwbaar opgewekte elektriciteit per gemeente in terajoule, met een reeks vanaf 2010. De Regionale klimaatmonitor van RVO verdeelt landelijke en regionale registraties over gemeenten met een verdeelsleutel; de indicator heet Totaal bekende hernieuwbare elektriciteit (code hern_el_tot). Je exporteert een selectie met de hand als CSV of Excel.",
   "frequentie": "jaar",
   "formaat": "Bestand",
   "toegang": "open",
   "sinds": 2010,
-  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
+  "laatstGecontroleerd": "2026-12-09T08:20:00+01:00",
   "bronUrl": "https://klimaatmonitor.databank.nl/",
   "documentatieUrl": "https://klimaatmonitor.databank.nl/content/klimaatmonitor-api",
   "beperkingen": [
-    "De Regionale klimaatmonitor wordt beheerd door de Rijksdienst voor Ondernemend Nederland (RVO). Noch de disclaimer, noch de gebruiksvoorwaarden van de Open Data Service noemen een licentie.",
-    "RVO wijst aansprakelijkheid voor onjuiste of verouderde informatie af en stelt dat aan de datasets geen rechten kunnen worden ontleend.",
-    "De gebruiksvoorwaarden van de Open Data Service richten zich op (decentrale) overheden, die de webservices vrij mogen gebruiken zolang ze de dienst niet overbelasten. Of hergebruik door anderen is toegestaan, staat er niet.",
-    "Geautomatiseerd ophalen gaat via de Open Data Service, een JSON-API. Die vraagt een API-sleutel die je met naam, organisatie en mailadres via het contactformulier aanvraagt. De sleutel mag je niet delen.",
-    "RVO vraagt applicaties de opgehaalde gegevens zelf op te slaan en niet rechtstreeks aan de Open Data Service te koppelen.",
-    "De cijfers zijn een regionale uitsplitsing van landelijke registraties. Van de meeste technieken is de lokale productie niet bekend; de monitor verdeelt dan het landelijke, provinciale of regionale totaal over gemeenten.",
-    "Die verdeling gaat volgens de monitor meestal op basis van het opgestelde vermogen van de productie-installaties. De grafiektitels noemen dat een verdeelsleutel.",
-    "Op 25 november 2026 is het dashboard Hernieuwbare energie op gemeenteniveau in een browser doorlopen. De reeks Hernieuwbare elektriciteit staat daar in TJ over de jaren 2010 tot en met 2024.",
-    "Daarmee zijn eenheid, frequentie en startjaar bij de bron bevestigd. Eerdere rondes kwamen daar niet bij, omdat het dashboard alleen interactief te doorlopen is.",
-    "Het nieuwste jaar in de reeks is 2024. Op welke datum RVO dat jaar toevoegde staat niet op de dashboardpagina, dus laatstBijgewerkt is leeg gelaten.",
-    "De afgeleide indicator Bekende hernieuwbare elektriciteit per inwoner staat in MJ per inwoner, niet in TJ. Controleer per indicator de eenheid die boven de grafiek staat.",
-    "Op data.overheid.nl staan twee registraties die naar de Klimaatmonitor verwijzen met verschillende licenties: een als CC BY 4.0 (ingediend door de gemeente Groningen) en een als publiek domein (via het Nationaal Georegister).",
-    "Geen van beide is een uitspraak van RVO zelf, en ze spreken elkaar tegen.",
-    "De registratie Klimaatmonitor - Database op data.overheid.nl noemt op 2 december 2026 Rijkswaterstaat als data-eigenaar en publiek domein als licentie, via het Nationaal Georegister. Weer een ander eigenaarschap dan RVO zelf meldt.",
-    "De registratie van de Klimaatmonitor op data.overheid.nl noemt RVO als data-eigenaar en verantwoordelijke, maar vermeldt geen licentie of gebruiksvoorwaarden.",
-    "RVO zegt op zijn eigen pagina over open data: \"De informatie van RVO is namelijk openbaar. U mag deze hergebruiken.\"",
-    "Bronvermelding is daar niet verplicht, \"tenzij het anders vermeld staat bij de datasets en webservices\", en beeldmateriaal is uitgezonderd.",
-    "Die uitspraak gaat over RVO-informatie in het algemeen en noemt geen licentienaam. De Klimaatmonitor bundelt daarnaast cijfers van andere registraties. Daarom blijft het veld licentie leeg en blijft deze dataset als voorbeeld gemarkeerd."
+    "De Regionale klimaatmonitor wordt beheerd door de Rijksdienst voor Ondernemend Nederland (RVO). RVO wijst aansprakelijkheid voor onjuiste of verouderde informatie af en stelt dat aan de datasets geen rechten kunnen worden ontleend.",
+    "Op 9 december 2026 antwoordt RVO in de FAQ onder Support op de vraag of de gegevens overgenomen mogen worden: \"Ja, alle gegevens op deze website zijn openbaar toegankelijk en voor iedereen vrij te gebruiken.\"",
+    "Daarbij geldt wel de eis altijd te vermelden dat de gegevens van de Regionale klimaatmonitor van RVO komen. Die twee uitspraken samen zijn de basis van het veld licentie.",
+    "Het is geen benoemde standaardlicentie zoals CC BY 4.0 maar een uitspraak van RVO zelf over de gegevens op deze site. Daarom staat de zekerheid op midden en niet op hoog.",
+    "Op data.overheid.nl staan registraties die naar de Klimaatmonitor verwijzen met tegenstrijdige licenties: CC BY 4.0 (via de gemeente Groningen) en publiek domein via het Nationaal Georegister, dat laatste met Rijkswaterstaat als eigenaar.",
+    "Geen van die twee komt van RVO zelf. Het veld licentie volgt daarom de uitspraak op de site van de Klimaatmonitor.",
+    "De Klimaatmonitor bundelt cijfers uit andere registraties, zoals CBS. De uitspraak van RVO gaat over de gegevens op deze site; voor doorlevering van een onderliggende bron kunnen aanvullende voorwaarden gelden.",
+    "Het overzicht van alle indicatoren (Excel, bijgewerkt 17 november 2026) is op 9 december 2026 gelezen. Daarin staat Totaal bekende hernieuwbare elektriciteit met code hern_el_tot en eenheid tj; daarmee is de eenheid bij de bron bevestigd.",
+    "Datzelfde overzicht geeft als bron en methode: verdeling van regionale gegevens hernieuwbare energie op basis van een verdeelsleutel per gemeente. De gemeentecijfers zijn dus voor veel technieken geen lokale meting.",
+    "Er bestaat ook een variant in TWh (code kern221a_elk_hnb) en een afgeleide per inwoner in MJ per inwoner. Controleer per indicator de eenheid die het overzicht of de grafiek noemt.",
+    "Op 25 november 2026 is het dashboard Hernieuwbare energie op gemeenteniveau in een browser doorlopen. De reeks staat daar in TJ over de jaren 2010 tot en met 2024. Daarmee zijn frequentie en startjaar bij de bron bevestigd.",
+    "Het nieuwsbericht Hernieuwbare energie 2024 van 19 juni 2026 meldt dat Hernieuwbare elektriciteit compleet is over 2024, nadat afvalverbranding, bio-WKK en stortgas waren toegevoegd.",
+    "Losse onderdelen zijn daarna over 2025 bijgewerkt: zonnepanelen en zonnestroom op 13 juni 2026, zonnestroom achter de meter op 1 september 2026 en windenergie op 22 november 2026. Het veld laatstBijgewerkt volgt die laatste datum.",
+    "Een jaar kan daardoor onvolledig zijn: niet elk onderdeel van de reeks is tot hetzelfde jaar bijgewerkt.",
+    "Geautomatiseerd ophalen gaat via de Open Data Service, een OData-API. Die vraagt een API-sleutel die je met naam, organisatie en mailadres via het contactformulier aanvraagt. De sleutel mag je niet delen.",
+    "Zonder sleutel antwoordt die service niet met een foutcode maar met een lege lijst: /ods/odata/Indicators gaf op 9 december 2026 HTTP 200 met nul records. Alleen $metadata is zonder sleutel leesbaar.",
+    "RVO vraagt applicaties de opgehaalde gegevens zelf op te slaan en niet rechtstreeks aan de Open Data Service te koppelen. Vrij gebruik mag, zolang je de dienst niet zo zwaar belast dat anderen hinder ondervinden.",
+    "De Open Data Service is in 2026 gewijzigd. Een nieuwsbericht van 30 november 2026 verwijst naar een presentatie en drie nieuwe vragen in de FAQ onder Support.",
+    "De kolommen van de handmatige export zijn niet gedocumenteerd in wat zonder sleutel of login te lezen is. Daarom staat er geen veldenlijst bij deze dataset."
   ],
   "preview": {
     "enabled": false,
@@ -38,11 +39,17 @@
   "prompt": {
     "valkuilen": [
       "Gemeentelijke herindelingen maken een reeks over lange perioden lastig te vergelijken; controleer de gebiedsindeling per jaar.",
-      "Controleer de eenheid in de export zelf voordat je rekent: Hernieuwbare elektriciteit staat in TJ, terwijl de variant per inwoner in MJ per inwoner staat.",
-      "De gemeentecijfers zijn voor veel technieken een verdeling van een landelijk totaal, geen lokale meting. Noem die verdeelsleutel als je per gemeente conclusies trekt."
+      "Controleer de eenheid per indicator: Totaal bekende hernieuwbare elektriciteit staat in TJ, er is een variant in TWh en de versie per inwoner staat in MJ per inwoner.",
+      "De gemeentecijfers zijn voor veel technieken een verdeling van een landelijk of regionaal totaal, geen lokale meting. Noem die verdeelsleutel als je per gemeente conclusies trekt.",
+      "Ontbrekende waarden komen in de API terug met een leeg Value en een ValueType: BelowThreshold, Hidden, NotApplicable of Missing. Lees die niet als nul.",
+      "Niet elk onderdeel van de reeks loopt tot hetzelfde jaar. Controleer of het totaal compleet is voordat je het nieuwste jaar met een eerder jaar vergelijkt."
     ]
   },
-  "zekerheid": "laag",
-  "voorbeeld": true,
-  "eenheid": "TJ"
+  "zekerheid": "midden",
+  "eenheid": "TJ",
+  "laatstBijgewerkt": "2026-11-22",
+  "licentie": {
+    "naam": "Regionale klimaatmonitor van RVO: vrij te gebruiken, met verplichte bronvermelding; geen benoemde open-datalicentie",
+    "url": "https://klimaatmonitor.databank.nl/faq/support"
+  }
 }
