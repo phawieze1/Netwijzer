@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-11-acm-energiemonitor-kolencentrales",
+  "titel": "Energiemonitor ACM: kolencentrales draaiden sinds juni op het hoogste niveau sinds 2022",
+  "samenvatting": "De ACM meldde op 11 december dat Nederlandse kolencentrales tussen juni en november 7,5 terawattuur elektriciteit maakten, twee tot drie keer zoveel als in dezelfde maanden van 2023 tot 2025. De day-ahead-prijs lag in november gemiddeld op 234 euro per megawattuur, ruim het dubbele van een jaar eerder. Op 3 december piekte die op 930 euro.",
+  "thema": "markt",
+  "bron": "Autoriteit Consument & Markt",
+  "bronUrl": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-hoogste-inzet-kolencentrales-sinds-2022",
+  "gepubliceerd": "2026-12-11",
+  "toegevoegd": "2026-12-14T08:45:00+01:00",
+  "datasets": [
+    "day-ahead-prijzen-nl"
+  ],
+  "zekerheid": "hoog"
+}
