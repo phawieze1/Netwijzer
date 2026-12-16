@@ -10,7 +10,7 @@
   "toegang": "open",
   "sinds": 2016,
   "eenheid": "kV",
-  "laatstGecontroleerd": "2026-12-02T08:30:00+01:00",
+  "laatstGecontroleerd": "2026-12-16T08:22:00+01:00",
   "bronUrl": "https://www.pdok.nl/datasets",
   "beperkingen": [
     "Bij een eerdere controle is wel een landelijke laag met bovengrondse hoogspanningslijnen gevonden: de RIVM-netkaart, geregistreerd via het Nationaal Georegister. Die staat nu als eigen item in de catalogus.",
@@ -19,7 +19,9 @@
     "Geen van die treffers is een landelijke laag met schakel- of transformatorstations. Wat er staat is regionaal, zoals Elektriciteitstations Tennet en Netbeheerders Zuid-Holland 2024, of als historie gemarkeerd.",
     "Op 2 december 2026 is het Nationaal Georegister opnieuw via zijn CSW-dienst doorzocht, nu op elektriciteitsstation, transformatorstation, schakelstation en hoogspanningsstation. Dat gaf samen 13 treffers.",
     "Ook daar zat geen landelijke laag met stations bij: wat eruit komt is Elektriciteitstations Tennet en Netbeheerders Zuid-Holland 2024, een reeks kaarten uit een milieueffectrapportage en lagen over wateroverlast bij transformatorstations.",
-    "Wat PDOK wel landelijk aanbiedt zijn de liggingsgegevens elektriciteitsnetten van Liander, onder CC BY 4.0. Die dekken alleen het gebied van Liander en bevatten ook midden- en laagspanning.",
+    "Op 16 december 2026 was pdok.nl voor het eerst in weken wel bereikbaar. De datasetlijst telt 195 datasets; het thema Energie bevat er vijf, alle vijf potentieelkaarten van de RVO over warmte en windsnelheid.",
+    "In die hele lijst staat geen dataset over het elektriciteitsnet: geen hoogspanningslijnen, geen stations en ook niet de liggingsgegevens van een netbeheerder. De leverancier pdok is voor dit item dus niet houdbaar.",
+    "Een zoekopdracht in het Nationaal Georegister op liggingsgegevens elektriciteitsnet gaf op 16 december 2026 vijf treffers, geen daarvan een kaart van een netbeheerder. Ook de laag van Liander is dus niet terug te vinden.",
     "Omdat de onderliggende bron niet is vastgesteld, zijn leverancier, frequentie, startjaar, eenheid en licentie van dit item niet bij een bron bevestigd. Het item blijft daarom als voorbeeld gemarkeerd.",
     "De oorspronkelijke beschrijving meldde dat overheidsbronnen en OpenStreetMap door elkaar lopen. Dat is niet terug te vinden bij PDOK en is bij geen van de controles bevestigd.",
     "Verwijder dit item met de hand zodra de catalogus de echte netkaarten dekt, net als bij de verzonnen evenementen in de agenda. Een agent mag bestanden niet weggooien."
