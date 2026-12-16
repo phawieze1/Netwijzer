@@ -1,0 +1,117 @@
+{
+  "slug": "opwek-wind-op-land",
+  "naam": "Opwek wind op land",
+  "leverancier": "ned",
+  "thema": "opwek",
+  "beschrijving": "Opwek van windturbines op land, landelijk en per provincie. Het Nationaal Energie Dashboard benadert de productie met een model, omdat niet van elke turbine openbare meetgegevens bestaan; het combineert daarvoor cijfers van het CBS met weergegevens van het KNMI. Naast de gerealiseerde opwek staat er een voorspelling van zeven dagen vooruit.",
+  "frequentie": "uur",
+  "frequentieLabel": "per uur; de datacatalogus noemt voor dit type ook tijdstappen van 10 en 15 minuten",
+  "formaat": "API",
+  "toegang": "account",
+  "sinds": 2016,
+  "eenheid": "kW",
+  "laatstBijgewerkt": "2026-12-16",
+  "laatstGecontroleerd": "2026-12-16T08:22:00+01:00",
+  "bronUrl": "https://ned.nl/nl/dataportaal/energie-productie/elektriciteit/windenergie-op-land",
+  "documentatieUrl": "https://ned.nl/nl/datacatalogus",
+  "licentie": {
+    "naam": "Vrij te gebruiken met bronvermelding, volgens de datasetpagina van ned.nl",
+    "url": "https://ned.nl/nl/dataportaal/energie-productie/elektriciteit/windenergie-op-land"
+  },
+  "velden": [
+    {
+      "naam": "validfrom",
+      "type": "datum-tijd",
+      "betekenis": "Begin van het interval waarover de waarde geldt"
+    },
+    {
+      "naam": "validto",
+      "type": "datum-tijd",
+      "betekenis": "Einde van het interval waarover de waarde geldt"
+    },
+    {
+      "naam": "capacity",
+      "type": "getal",
+      "betekenis": "Vermogen in kW"
+    },
+    {
+      "naam": "volume",
+      "type": "getal",
+      "betekenis": "Volume in kWh"
+    },
+    {
+      "naam": "percentage",
+      "type": "getal",
+      "betekenis": "Benutting als percentage van het totaal geinstalleerde vermogen"
+    },
+    {
+      "naam": "point",
+      "type": "verwijzing",
+      "betekenis": "Het gebied waar de waarde over gaat: Nederland als geheel of een provincie"
+    },
+    {
+      "naam": "type",
+      "type": "verwijzing",
+      "betekenis": "De energiedrager; wind op land is type 1, met API-naam Wind"
+    },
+    {
+      "naam": "granularity",
+      "type": "verwijzing",
+      "betekenis": "De tijdstap van het record"
+    },
+    {
+      "naam": "granularitytimezone",
+      "type": "verwijzing",
+      "betekenis": "De tijdzone van de tijdstap: UTC of Europe/Amsterdam"
+    },
+    {
+      "naam": "activity",
+      "type": "verwijzing",
+      "betekenis": "Levering of verbruik; volgens de specificatie wordt op dit moment alleen levering ondersteund"
+    },
+    {
+      "naam": "classification",
+      "type": "verwijzing",
+      "betekenis": "Soort waarde; op dit moment alleen near-realtime"
+    },
+    {
+      "naam": "emission",
+      "type": "geheel getal",
+      "betekenis": "CO2-uitstoot in ton; mag leeg zijn en is voor wind niet van toepassing"
+    },
+    {
+      "naam": "emissionfactor",
+      "type": "getal",
+      "betekenis": "Emissiefactor; mag leeg zijn"
+    },
+    {
+      "naam": "lastupdate",
+      "type": "datum-tijd",
+      "betekenis": "Wanneer het record voor het laatst is bijgewerkt"
+    }
+  ],
+  "beperkingen": [
+    "De opwek is niet bemeten maar gemodelleerd: ned.nl schrijft dat de actuele productie wordt benaderd aan de hand van openbare data, omdat niet van alle turbines meetgegevens beschikbaar zijn.",
+    "Voor het downloaden van de bestanden en voor een API-sleutel is een gratis account op ned.nl nodig.",
+    "De datasetpagina zelf noemt geen eenheid. De eenheden hier komen uit de API-specificatie op api.ned.nl/v1/docs: capacity staat in kW en volume in kWh.",
+    "De datasetpagina toont de reeks per uur, per maand en per jaar; de datacatalogus noemt voor type 1 daarnaast tijdstappen van 10 en 15 minuten. Welke stap de API werkelijk teruggeeft is niet met een sleutel getoetst.",
+    "De uursbestanden op de datasetpagina lopen van 2017 tot en met 2026, terwijl de pagina zegt dat het dashboard data vanaf 2016 heeft. Het veld sinds volgt die laatste uitspraak.",
+    "De voorspelling van zeven dagen komt uit hetzelfde model en wordt volgens ned.nl samen met onderzoeksinstituut Entrance gevalideerd. Reken een voorspelling niet mee als gerealiseerde opwek.",
+    "De API geeft standaard 144 records per pagina terug, met 200 als maximum. Haal langere reeksen op met paginering.",
+    "De algemene voorwaarden van ned.nl verbieden het doorverkopen of verspreiden aan derden zonder toestemming; de datasetpagina staat hergebruik met bronvermelding wel toe. Een benoemde open-datalicentie is er niet."
+  ],
+  "preview": {
+    "enabled": false,
+    "weergave": "weefsel"
+  },
+  "prompt": {
+    "valkuilen": [
+      "Dit is een modelmatige schatting, geen meting per turbine. Presenteer de reeks niet als bemeten productie.",
+      "capacity is een vermogen in kW en volume een hoeveelheid in kWh. Tel capacity niet op over tijdstappen alsof het energie is.",
+      "Kies bewust een granularitytimezone: UTC en Europe/Amsterdam geven rond de zomertijdwissel een andere dagindeling.",
+      "Het opgestelde windvermogen op land is sinds 2016 flink gegroeid. Zet een jaarvergelijking af tegen dat vermogen en niet tegen de absolute opwek alleen.",
+      "Filter op classification als je alleen gerealiseerde waarden wilt; de reeks bevat ook een voorspelling voor zeven dagen vooruit."
+    ]
+  },
+  "zekerheid": "midden"
+}
