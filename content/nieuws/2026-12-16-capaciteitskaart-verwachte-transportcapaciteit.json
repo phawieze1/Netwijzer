@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-16-capaciteitskaart-verwachte-transportcapaciteit",
+  "titel": "Capaciteitskaart laat nu zien hoe de transportcapaciteit zich naar verwachting ontwikkelt",
+  "samenvatting": "De capaciteitskaart van de netbeheerders toont voortaan de verwachte ontwikkeling van de transportcapaciteit, apart voor afname en teruglevering. Voor het Enexis-gebied loopt de reeks tot 2040, met gegevens van Enexis en TenneT. Een grafiek zet beschikbare capaciteit, de piekbehoefte van bestaande klanten en het vermogen op de wachtlijst naast elkaar. Enexis noemt het een indicatie, geen garantie.",
+  "thema": "net",
+  "bron": "Enexis",
+  "bronUrl": "https://www.enexis.nl/nieuws/2026/12/update-capaciteitskaart",
+  "gepubliceerd": "2026-12-16",
+  "toegevoegd": "2026-12-17T07:30:00+01:00",
+  "datasets": [
+    "capaciteitskaart-elektriciteitsnet"
+  ],
+  "zekerheid": "hoog"
+}
