@@ -1,0 +1,12 @@
+{
+  "slug": "2026-12-15-netbeheerders-herberekening-netcapaciteit",
+  "titel": "Netbeheerders bepalen in de eerste helft van 2027 opnieuw hoeveel transportcapaciteit er is",
+  "samenvatting": "Netbeheer Nederland legt uit dat netbeheerders in de eerste helft van 2027 opnieuw bepalen hoeveel transportcapaciteit beschikbaar is. Per 1 januari 2027 vervalt de reservering voor kleinverbruikers. Meegewogen worden de actuele belasting, gerealiseerde uitbreidingen en gewijzigde verwachtingen. Extra capaciteit betekent niet dat elke wachtende aanvraag kan worden aangesloten; prioritering verandert alleen de volgorde.",
+  "thema": "net",
+  "bron": "Netbeheer Nederland",
+  "bronUrl": "https://www.netbeheernederland.nl/artikelen/zo-werkt-het/zo-werkt-het-actualisatie-beschikbare-netcapaciteit-na-herberekening",
+  "gepubliceerd": "2026-12-15",
+  "toegevoegd": "2026-12-17T07:30:00+01:00",
+  "datasets": ["capaciteitskaart-elektriciteitsnet"],
+  "zekerheid": "hoog"
+}
