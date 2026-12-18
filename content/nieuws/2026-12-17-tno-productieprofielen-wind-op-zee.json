@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-17-tno-productieprofielen-wind-op-zee",
+  "titel": "TNO rekent ruim 52.000 varianten door voor de opbrengst van wind op zee",
+  "samenvatting": "TNO publiceert een methodiek en whitepaper waarmee de opbrengst van toekomstige windparken op zee in energiesysteemstudies meebeweegt met locatie, weerjaar, windrichting, parkdichtheid en zogeffecten van omliggende parken. Over 140 combinaties van regio en parkontwerp ligt de gemiddelde jaarlijkse capaciteitsfactor tussen 40,7 procent in weerjaar 2010 en 49,5 procent in 2015. De uurprofielen zijn gekoppeld aan TNO-model OPERA.",
+  "thema": "opwek",
+  "bron": "TNO",
+  "bronUrl": "https://www.tno.nl/nl/newsroom/2026/12/tno-brengt-bijdrage-wind-zee-toekomstig/",
+  "gepubliceerd": "2026-12-17",
+  "toegevoegd": "2026-12-18T07:10:00+01:00",
+  "datasets": [
+    "opwek-wind-op-zee"
+  ],
+  "zekerheid": "hoog"
+}

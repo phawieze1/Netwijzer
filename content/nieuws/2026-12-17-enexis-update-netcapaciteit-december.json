@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-17-enexis-update-netcapaciteit-december",
+  "titel": "Enexis meldt geen nieuwe knelpunten en 182 megawatt vrijgegeven capaciteit",
+  "samenvatting": "Enexis meldt deze maand geen nieuwe knelpunten in zijn net. Eén congestieonderzoek is afgerond: station Weiwerd in Groningen gaat voor afname van fase 1a naar fase 2 met congestiemanagement; klanten blijven op de wachtlijst. De eerste vrijgave van gereserveerde capaciteit leverde ruimte voor 3.118 aansluitingen op, samen 182 megawatt. Een tweede vrijgave volgt in de eerste helft van 2027.",
+  "thema": "net",
+  "bron": "Enexis",
+  "bronUrl": "https://www.enexis.nl/nieuws/2026/12/update-netcapaciteit-december-2026",
+  "gepubliceerd": "2026-12-17",
+  "toegevoegd": "2026-12-18T07:10:00+01:00",
+  "datasets": [
+    "capaciteitskaart-elektriciteitsnet"
+  ],
+  "zekerheid": "hoog"
+}
