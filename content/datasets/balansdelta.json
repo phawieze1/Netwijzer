@@ -11,9 +11,9 @@
   "sinds": 2019,
   "eenheid": "MW",
   "laatstBijgewerkt": "2026-10-09",
-  "laatstGecontroleerd": "2026-12-16T08:22:00+01:00",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
   "bronUrl": "https://www.tennet.eu/nl-en/grids-and-markets/transparency-data-netherlands/download-page-transparency",
-  "documentatieUrl": "https://developer.tennet.eu/specs/balance-delta-high-res",
+  "documentatieUrl": "https://developer.tennet.eu/specs/v1/balance-delta-high-res",
   "licentie": {
     "naam": "API Gateway Service General Terms and Conditions van TenneT; geen open-datalicentie",
     "url": "https://developer.tennet.eu/fair-use-policy/"
@@ -98,7 +98,14 @@
     "Alle 16 velden hieronder staan daarin als verplicht. De CSV gebruikt er andere kolomnamen voor: Isp voor sequence, Power In Activated Afrr voor power_afrr_in, Highest Upward Regulation Price voor max_upw_regulation_price, enzovoort.",
     "De eerste twee CSV-kolommen heten Timeinterval Start Loc en End Loc en staan in het voorbeeld zonder Z, dus in lokale tijd, terwijl de JSON UTC met Z geeft. De beschrijving noemt dat ook: UTC of lokaal, afhankelijk van de parameter.",
     "Ook de kolomvolgorde verschilt: in de CSV staan de bijdragen van PICASSO en MARI achteraan, na de prijzen, en de laatste kolomnaam begint met een spatie.",
-    "Het CSV-voorbeeld in de specificatie is komma-gescheiden en heeft punten van één minuut, terwijl /latest elke 12 seconden ververst. De resolutie van het tijdvak-endpoint staat niet in de specificatie."
+    "Het CSV-voorbeeld in de specificatie is komma-gescheiden en heeft punten van één minuut, terwijl /latest elke 12 seconden ververst. De resolutie van het tijdvak-endpoint staat niet in de specificatie.",
+    "Op 23 december 2026 stuurt het oude adres developer.tennet.eu/specs/balance-delta-high-res door naar developer.tennet.eu/specs/v1/balance-delta-high-res. Het veld documentatieUrl wijst nu rechtstreeks naar dat adres.",
+    "Die pagina is op 23 december 2026 opnieuw uitgelezen. De meegeleverde beschrijving is nog steeds Aether - Balance Delta High resolution 1.5.0 op OpenAPI 3.0.3.",
+    "Daarin staan dezelfde twee endpoints, dezelfde 16 verplichte velden, dezelfde verzoeklimieten en hetzelfde CSV-voorbeeld als in de vorige ronde.",
+    "Frequentie, formaat, toegang, eenheid, velden en licentie zijn daarmee ongewijzigd ten opzichte van de vorige ronde.",
+    "Ook op 23 december 2026 bleef het exportportaal onbereikbaar: www.tennet.eu gaf HTTP 403, ook met een browserkenmerk in het verzoek.",
+    "publications.tennet.eu gaf diezelfde dag HTTP 404 op de hoofdpagina en op /publications, /Publications, /exports en /Exports.",
+    "Het veld sinds is daardoor voor de derde ronde op rij niet bij de bron te toetsen. Dat ene onbevestigde verplichte veld blijft de reden dat dit item als voorbeeld staat met zekerheid laag."
   ],
   "preview": {
     "enabled": false,

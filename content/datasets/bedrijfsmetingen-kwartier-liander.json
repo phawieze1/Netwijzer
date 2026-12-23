@@ -1,0 +1,61 @@
+{
+  "slug": "bedrijfsmetingen-kwartier-liander",
+  "naam": "Historische 15-minuten bedrijfsmetingen Liander",
+  "leverancier": "liander",
+  "thema": "net",
+  "beschrijving": "Kwartierwaarden van de belasting op het net van Liander over heel 2024, op drie netniveaus: installaties van onderstations, transformatoren en uitgaande middenspanningskabels. Daarnaast staan er genormaliseerde en geanonimiseerde reeksen van een aantal zon- en windparken in, met alleen een grove locatie-aanduiding.",
+  "frequentie": "kwartier",
+  "frequentieLabel": "kwartierwaarden over heel 2024, eenmalige release",
+  "formaat": "Bestand",
+  "toegang": "open",
+  "sinds": 2024,
+  "laatstBijgewerkt": "2025-08-07",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
+  "bronUrl": "https://www.liander.nl/over-ons/open-data",
+  "licentie": {
+    "naam": "Liander open data: hergebruik toegestaan met naamsvermelding",
+    "url": "https://www.liander.nl/over-ons/open-data/disclaimer"
+  },
+  "velden": [
+    {
+      "naam": "datetime",
+      "type": "datum-tijd (UTC)",
+      "betekenis": "Begin van het kwartier, genoteerd met tijdzone +00:00"
+    },
+    {
+      "naam": "load",
+      "type": "getal",
+      "betekenis": "Belasting in dat kwartier, in de bestanden van onderstations, transformatoren en middenspanningskabels; de eenheid staat niet in de documentatie"
+    },
+    {
+      "naam": "load_normalized",
+      "type": "getal",
+      "betekenis": "Genormaliseerde belasting, alleen in de bestanden van zon- en windparken"
+    }
+  ],
+  "beperkingen": [
+    "De download is een zip van ongeveer 10 MB met 60 CSV-bestanden, verdeeld over vijf mappen: station_installation (16), transformer (16), mv_feeder (16), solar_park (6) en wind_park (6).",
+    "Elk bestand bevat 35.136 regels, dat is 366 dagen van 96 kwartieren. De reeks loopt van 1 januari 2024 00:00 UTC tot en met 31 december 2024 23:45 UTC.",
+    "De zip is op 23 december 2026 opgehaald en gaf HTTP 200 met Last-Modified 7 augustus 2025; de bestanden erin dateren van 23 juli 2025. Het veld laatstBijgewerkt volgt die datum, want op de pagina staat geen peildatum.",
+    "Liander noemt alleen de eenheid niet. De waarden lopen tot enkele tientallen miljoenen, wat op watt of VA wijst, maar dat is nergens bevestigd; het veld eenheid is daarom leeg gelaten.",
+    "De bestanden van onderstations en transformatoren bevatten ook negatieve waarden. Wat het teken betekent staat niet in de documentatie.",
+    "Er zit geen toelichting in de zip en er is geen apart documentatiebestand; alles wat over deze dataset is vastgelegd staat in de alinea op de open-datapagina van Liander.",
+    "De bestandsnamen noemen stations bij naam, bijvoorbeeld OS Edam of RS Angerlo. De reeksen van zon- en windparken zijn juist genormaliseerd en dragen alleen een grove locatie, zoals 'Within 15 kilometers of Alphen aan den Rijn'.",
+    "Liander noemt geen benoemde open licentie. Volgens de disclaimer mogen de gegevens gekopieerd, verspreid, doorgegeven of hergebruikt worden mits de naam van Liander met het jaartal van publicatie wordt vermeld.",
+    "Liander behoudt daarbij zijn rechten, waaronder het databankenrecht, en geeft geen garantie dat de gegevens juist of volledig zijn.",
+    "Het gaat om een selectie van stations, niet om het hele net van Liander. Hoe die selectie is gemaakt staat er niet bij."
+  ],
+  "preview": {
+    "enabled": false
+  },
+  "prompt": {
+    "valkuilen": [
+      "De tijdstippen staan in UTC met +00:00. Zet ze om naar Nederlandse tijd voordat u een dagcurve tekent, anders schuift de piek een of twee uur.",
+      "2024 is een schrikkeljaar: 35.136 kwartieren, niet 35.040. Controleer dat voordat u reeksen naast elkaar legt.",
+      "De kolom load heeft geen gedocumenteerde eenheid. Noem in een grafiek geen MW of kW zonder dat eerst bij Liander na te gaan.",
+      "De parken staan genormaliseerd in de data en de stations niet. Zet die twee niet in dezelfde grafiekschaal.",
+      "Negatieve waarden zijn niet per se fouten; filter ze niet weg voordat u weet wat het teken betekent."
+    ]
+  },
+  "zekerheid": "midden"
+}

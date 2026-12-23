@@ -10,8 +10,8 @@
   "toegang": "open",
   "sinds": 2021,
   "eenheid": "MW",
-  "laatstBijgewerkt": "2026-12-04",
-  "laatstGecontroleerd": "2026-12-16T08:22:00+01:00",
+  "laatstBijgewerkt": "2026-12-16",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
   "bronUrl": "https://capaciteitskaart.netbeheernederland.nl/",
   "documentatieUrl": "https://capaciteitskaart.netbeheernederland.nl/info/algemene-info",
   "velden": [
@@ -145,8 +145,9 @@
     "De kaart kent geen historische reeks, dus frequentie blijft op statisch staan: elke download is een momentopname.",
     "Elke netbeheerder werkt daarbinnen zijn eigen gegevens bij; de pagina Laatst vernieuwd geeft per netbeheerder en per gegevenssoort de datum van de laatste wijziging.",
     "Datzelfde informatiemodel noemt als beoogde actualisatie een driemaandelijkse update voor capaciteitsinformatie en werkzaamheden en een maandelijkse update voor wachtrij-informatie. De datums op Laatst vernieuwd wijken daarvan af.",
-    "De pagina Laatst vernieuwd gaf op 16 december 2026 dezelfde datums als een week eerder: TenneT 4 december, Enexis 1 december, Liander 27 november, Stedin 30 oktober, en kleurinformatie van Stedin 24 november 2026.",
-    "Het veld laatstBijgewerkt volgt de nieuwste daarvan en staat daarom op 4 december 2026.",
+    "De pagina Laatst vernieuwd gaf op 23 december 2026 nieuwere datums dan een week eerder: TenneT 16 december, Enexis 7 december, Liander 27 november en Stedin 30 oktober 2026.",
+    "Bij Stedin wijkt een deel af: kleurinformatie en jaartal congestie opgelost staan op 24 november en netuitbreidingen op 15 december 2026.",
+    "Het veld laatstBijgewerkt volgt de nieuwste daarvan en staat daarom op 16 december 2026.",
     "Esri Nederland publiceert de twee kaartlagen ook los in ArcGIS Online, met als vermelde verversing wekelijks en met de Esri Nederland Terms of Use. Die voorwaarden gelden voor die services, niet voor de CSV-download hier.",
     "De bronhouderlink die Esri daarbij opgeeft, data.partnersinenergie.nl, leidt door naar capaciteitskaart.netbeheernederland.nl en voegt geen voorwaarden toe.",
     "De kaart is bedoeld voor plannen die een netaansluiting groter dan 3 x 80 ampere nodig hebben.",
@@ -159,7 +160,12 @@
     "Het eerste bestand telde 606 regels, het jaarbestand 860. Het verschil tussen de twee zit dus niet meer in de kolommen maar alleen in het aantal jaren per gebied.",
     "tennetgebieden.csv had er ook afname_beperking, afname_tso_limiet, opwek_beperking, opwek_tso_limiet, voorspelde_capaciteit per richting, start, eind, jaar, kwartaal, jaartal_opgelost per richting en congestie_url bij.",
     "projecten.csv heet in de documentatie einddatum maar in het bestand einddatum_string, en had er ook een naamloze eerste kolom, jaar_num, kwartaal_num, start, eind, tijdschema_beschrijving, project_fase, bron en project_url bij.",
-    "De kolommen project_fase en project_type horen bij de projectfases die de pagina Algemene info aankondigt. De toegestane waarden staan niet in de documentatie; in de steekproef van 9 december 2026 stond er onder meer scheduled."
+    "De kolommen project_fase en project_type horen bij de projectfases die de pagina Algemene info aankondigt. De toegestane waarden staan niet in de documentatie; in de steekproef van 9 december 2026 stond er onder meer scheduled.",
+    "Op 23 december 2026 stond op de pagina Algemene info nog steeds geen licentie en geen hergebruikvoorwaarde.",
+    "Wat er wel staat is de disclaimer: geen garanties voor volledigheid, juistheid of actualiteit, en gebruik van de gegevens is op eigen verantwoordelijkheid.",
+    "Die pagina noemt de frequentie nu alleen nog als 'De kaart wordt regelmatig geüpdatet', zonder het kwartaal te noemen. Het veld frequentieLabel houdt de eerdere, concretere uitspraak uit de FAQ aan.",
+    "De FAQ-pagina zelf gaf op 23 december 2026 HTTP 500, dus die uitspraak is deze ronde niet opnieuw bevestigd.",
+    "Zonder licentienaam blijft dit item als voorbeeld gemarkeerd met zekerheid laag, ook al is alle overige metadata inmiddels bij de bron bevestigd."
   ],
   "preview": {
     "enabled": false,
