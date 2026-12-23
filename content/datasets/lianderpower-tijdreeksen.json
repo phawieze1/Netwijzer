@@ -1,0 +1,43 @@
+{
+  "slug": "lianderpower-tijdreeksen",
+  "naam": "LianderPower: tijdreeksen uit het distributienet met weerdata",
+  "leverancier": "liander",
+  "thema": "net",
+  "beschrijving": "Geanonimiseerde historische tijdreeksen uit het elektriciteitsdistributienet van Liander over 2013 tot en met 2024, met vijfminutenmetingen en daarnaast uurlijkse weergegevens van Open-Meteo met 38 variabelen. Bedoeld voor onderzoek naar tijdreeksmodellering, voorspellen, imputatie en machine learning voor het elektriciteitsnet.",
+  "frequentie": "minuut",
+  "frequentieLabel": "vijfminutenwaarden, eenmalige release",
+  "formaat": "Bestand",
+  "toegang": "open",
+  "sinds": 2013,
+  "laatstBijgewerkt": "2026-11-30",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
+  "bronUrl": "https://www.liander.nl/over-ons/open-data",
+  "licentie": {
+    "naam": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.nl"
+  },
+  "beperkingen": [
+    "De release heet versie 1.1.0 en bestaat uit measurements.parquet, weather.parquet en croissant.json, met een toelichtend metadatadocument (pdf) en de gebruikte verwerkingsscripts.",
+    "Het downloadbestand is een zip van ruim 3,2 GB. De kolomnamen en eenheden staan in croissant.json en in het metadatadocument in die zip.",
+    "Die twee zijn bij deze controle niet geopend, omdat het bestand daarvoor te groot is. Het veld velden en het veld eenheid zijn daarom leeg gelaten.",
+    "De zip is op 23 december 2026 opgevraagd en gaf HTTP 200 met Last-Modified 30 november 2026. Het veld laatstBijgewerkt volgt die datum; op de pagina zelf staat geen peildatum.",
+    "De downloadknop op de open-datapagina van Liander wijst naar een doorstuurlink van Outlook (safelinks). Het onderliggende adres is een blob op alldxpprdstor.blob.core.windows.net; dat adres kan wijzigen, dus begin bij de open-datapagina.",
+    "De dataset bevat geen klantgegevens, EAN's, exacte assetlocaties, nettopologie, schakelstanden, feeder-identifiers of ruwe individuele sensormetingen.",
+    "Locaties zijn geanonimiseerd door ze willekeurig tot 5 km te verschuiven; locaties met lage dichtheid zijn samengevoegd met nabijgelegen locaties. Meetreeksen zijn geaggregeerd voordat ze openbaar werden gesteld.",
+    "Liander noemt bij deze dataset wel een licentie: CC BY 4.0. Dat wijkt af van de overige open datasets van Liander, waar alleen de disclaimer geldt.",
+    "De weergegevens komen van Open-Meteo (open-meteo.com) en staan eveneens onder CC BY 4.0; die bron hoort apart vermeld te worden.",
+    "Of de reeks na 2024 wordt doorgetrokken staat nergens. Behandel de dataset als een eenmalige release, niet als een lopende reeks."
+  ],
+  "preview": {
+    "enabled": false
+  },
+  "prompt": {
+    "valkuilen": [
+      "De locaties in deze dataset zijn met opzet verschoven en samengevoegd. Koppel ze niet aan echte stations of postcodes.",
+      "De metingen staan per vijf minuten en het weer per uur. Breng ze naar dezelfde stap voordat u ze samenvoegt, anders herhaalt u elke weerwaarde twaalf keer zonder dat te bedoelen.",
+      "Lees de eenheden uit croissant.json of het metadatadocument in de zip; die staan niet op de webpagina.",
+      "De dataset dekt 2013 tot en met 2024 en wordt niet aangevuld. Gebruik hem niet voor actuele netbelasting."
+    ]
+  },
+  "zekerheid": "midden"
+}

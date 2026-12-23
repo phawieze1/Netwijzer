@@ -1,0 +1,85 @@
+{
+  "slug": "zonnestroom-vermogen-per-regio",
+  "naam": "Zonnestroom; vermogen en vermogensklasse, bedrijven en woningen, regio",
+  "leverancier": "cbs-statline",
+  "thema": "opwek",
+  "beschrijving": "Opgesteld vermogen van zonnepanelen en omvormers, het aantal zonnestroominstallaties en de geproduceerde zonnestroom, uit te splitsen naar sector (bedrijven of woningen), naar vermogensklasse (klein, groot op dak, groot op veld) en naar gemeente, provincie, landsdeel, RES-regio en subRES-regio. StatLine-tabel 85005NED, op te halen via de open OData-API van CBS.",
+  "frequentie": "jaar",
+  "frequentieLabel": "twee keer per jaar bijgewerkt",
+  "formaat": "API",
+  "toegang": "open",
+  "sinds": 2019,
+  "eenheid": "kWp",
+  "laatstBijgewerkt": "2026-11-13",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
+  "bronUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/85005NED",
+  "documentatieUrl": "https://www.cbs.nl/nl-nl/onze-diensten/open-data/statline-als-open-data",
+  "licentie": {
+    "naam": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.nl"
+  },
+  "velden": [
+    {
+      "naam": "SectorEnVermogensklasse",
+      "type": "tekst",
+      "betekenis": "Code van de sector of de vermogensklasse, bijvoorbeeld E007161 voor alle economische activiteit en woningen samen, E007037 voor woningen, A050176 voor paneelvermogen tot en met 15 kWp en A050178 voor groot paneelvermogen op veld"
+    },
+    {
+      "naam": "RegioS",
+      "type": "tekst",
+      "betekenis": "Regiocode: NL01 voor Nederland, LD.. voor landsdeel, PV.. voor provincie, GM.... voor gemeente, ES.. voor RES-regio en ET.... voor subRES-regio"
+    },
+    {
+      "naam": "Perioden",
+      "type": "tekst",
+      "betekenis": "Periodecode, bijvoorbeeld 2025JJ00 voor het jaar 2025; de laatste periode kan een halfjaarstand zijn (2026 t/m Q2)"
+    },
+    {
+      "naam": "Installaties_1",
+      "type": "geheel getal",
+      "betekenis": "Aantal zonnestroominstallaties aan het einde van de referentieperiode"
+    },
+    {
+      "naam": "OpgesteldVermogenVanZonnepanelen_2",
+      "type": "getal",
+      "betekenis": "Opgesteld elektrisch vermogen van de panelen in kWp aan het einde van de referentieperiode"
+    },
+    {
+      "naam": "OpgesteldVermogenOmvormers_3",
+      "type": "getal",
+      "betekenis": "Opgesteld elektrisch vermogen van de omvormers in kW aan het einde van de referentieperiode"
+    },
+    {
+      "naam": "ProductieVanZonnestroom_4",
+      "type": "getal",
+      "betekenis": "Geproduceerde elektriciteit uit zonnestroominstallaties in mln kWh over de referentieperiode"
+    }
+  ],
+  "beperkingen": [
+    "Gegevens beschikbaar vanaf 2019. Voor eerdere jaren verwijst CBS naar de stopgezette tabel Zonnestroom; vermogen bedrijven en woningen, regio (indeling 2019).",
+    "Status van de cijfers op 23 december 2026: 2019 tot en met 2024 definitief, 2025 nader voorlopig en 2026 voorlopig.",
+    "De tabel is op 13 november 2026 geactualiseerd; toen zijn de cijfers over de eerste helft van 2026 toegevoegd. Cijfers over heel 2026 komen volgens CBS medio juni 2027.",
+    "De laatste periode in de tabel is daardoor geen heel jaar: 2026JJ00 draagt het label '2026 t/m Q2' en geeft de stand op 30 juni.",
+    "CBS geeft als frequentie 'tweemaal per jaar'. Het schema van deze catalogus kent die stap niet; het veld frequentie staat daarom op jaar en frequentieLabel noemt de werkelijke ritme.",
+    "De productie van zonnestroom kan niet naar gemeenteniveau worden uitgesplitst. Bij productie is subRES-regio het laagste schaalniveau.",
+    "De regionale indeling volgt de gemeentelijke indeling van het betreffende jaar, dus gemeentelijke herindelingen breken de reeks per gemeente.",
+    "Installaties op binnenwateren rekent CBS tot veldinstallaties, installaties boven een parkeerplaats tot dakinstallaties.",
+    "De standaard-API kent een limiet van 10.000 cellen per verzoek; via de feed is er geen maximum aan het aantal records.",
+    "CBS noemt op de pagina StatLine als open data zelf geen licentie. De copyrightpagina van CBS doet dat wel: Creative Commons Naamsvermelding, hergebruik toegestaan mits CBS als bron wordt vermeld.",
+    "De registratie van deze tabel op data.overheid.nl vermeldt eveneens CC-BY (4.0), met het CBS als bronhouder."
+  ],
+  "preview": {
+    "enabled": true,
+    "weergave": "staven"
+  },
+  "prompt": {
+    "valkuilen": [
+      "Paneelvermogen (kWp) en omvormervermogen (kW) zijn twee verschillende grootheden. Vergelijk ze niet met elkaar en tel ze niet op.",
+      "De dimensie SectorEnVermogensklasse mengt sectoren en vermogensklassen in een lijst. Tel E007161 niet bij de losse klassen op, want dan telt u dubbel.",
+      "Filter op het regioniveau dat u wilt: Nederland, landsdeel, provincie, gemeente en RES-regio staan door elkaar in dezelfde kolom.",
+      "De laatste periode kan een halfjaarstand zijn in plaats van een heel jaar. Zet die niet in een jaarreeks zonder dat erbij te zeggen.",
+      "Vermogen is een stand aan het einde van de periode, productie is een som over de periode. Deel het een niet door het ander zonder die verschillen mee te nemen."
+    ]
+  },
+  "zekerheid": "hoog"
+}

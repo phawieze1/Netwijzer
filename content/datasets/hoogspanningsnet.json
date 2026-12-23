@@ -10,7 +10,7 @@
   "toegang": "open",
   "sinds": 2016,
   "eenheid": "kV",
-  "laatstGecontroleerd": "2026-12-16T08:22:00+01:00",
+  "laatstGecontroleerd": "2026-12-23T08:15:00+01:00",
   "bronUrl": "https://www.pdok.nl/datasets",
   "beperkingen": [
     "Bij een eerdere controle is wel een landelijke laag met bovengrondse hoogspanningslijnen gevonden: de RIVM-netkaart, geregistreerd via het Nationaal Georegister. Die staat nu als eigen item in de catalogus.",
@@ -24,7 +24,12 @@
     "Een zoekopdracht in het Nationaal Georegister op liggingsgegevens elektriciteitsnet gaf op 16 december 2026 vijf treffers, geen daarvan een kaart van een netbeheerder. Ook de laag van Liander is dus niet terug te vinden.",
     "Omdat de onderliggende bron niet is vastgesteld, zijn leverancier, frequentie, startjaar, eenheid en licentie van dit item niet bij een bron bevestigd. Het item blijft daarom als voorbeeld gemarkeerd.",
     "De oorspronkelijke beschrijving meldde dat overheidsbronnen en OpenStreetMap door elkaar lopen. Dat is niet terug te vinden bij PDOK en is bij geen van de controles bevestigd.",
-    "Verwijder dit item met de hand zodra de catalogus de echte netkaarten dekt, net als bij de verzonnen evenementen in de agenda. Een agent mag bestanden niet weggooien."
+    "Verwijder dit item met de hand zodra de catalogus de echte netkaarten dekt, net als bij de verzonnen evenementen in de agenda. Een agent mag bestanden niet weggooien.",
+    "Op 23 december 2026 was pdok.nl opnieuw bereikbaar. De datasetlijst telt nu 196 datasets en bevat nog steeds niets over het elektriciteitsnet.",
+    "De energiegerelateerde datasets daar zijn potentieelkaarten van de RVO en twee REV-lagen van Rijkswaterstaat over productiefaciliteiten en productie-installaties.",
+    "Dezelfde dag is het Nationaal Georegister opnieuw via zijn CSW-dienst doorzocht op hoogspanningsstation, transformatorstation, schakelstation en elektriciteitsstation: samen 13 treffers, nog altijd zonder landelijke laag met stations.",
+    "Nieuw in die uitkomst is alleen pMIEK projecten - concreet en voorverkenning - vlakken, een provinciale laag over geplande energie-infrastructuur. Dat zijn projecten, geen stations, dus die vult dit item niet.",
+    "Leverancier, frequentie, startjaar, eenheid en licentie blijven dus onbevestigd. Het item blijft als voorbeeld gemarkeerd met zekerheid laag."
   ],
   "preview": {
     "enabled": false,
