@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-24-cbs-elektriciteitsbalans-oktober",
+  "titel": "CBS voegt oktober 2026 toe aan de elektriciteitsbalans",
+  "samenvatting": "StatLine-tabel 84575NED loopt sinds 24 december tot en met oktober 2026. De netto elektriciteitsproductie kwam die maand uit op 11.745 miljoen kWh, tegen 10.713 miljoen een jaar eerder. Kolen leverden 1.848 miljoen kWh, ruim het dubbele van oktober 2025; wind 3.465 en zon 1.498 miljoen. Het berekende netto verbruik was 10.196 miljoen kWh. Cijfers over 2026 zijn voorlopig.",
+  "thema": "verbruik",
+  "bron": "CBS StatLine",
+  "bronUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/84575NED",
+  "gepubliceerd": "2026-12-24",
+  "toegevoegd": "2026-12-24T07:20:00+01:00",
+  "datasets": [
+    "elektriciteitsbalans-cbs"
+  ],
+  "zekerheid": "hoog"
+}
