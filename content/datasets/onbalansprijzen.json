@@ -1,0 +1,122 @@
+{
+  "slug": "onbalansprijzen",
+  "naam": "Onbalansprijzen",
+  "leverancier": "tennet",
+  "thema": "markt",
+  "beschrijving": "De prijzen waarmee TenneT onbalans verrekent met programmaverantwoordelijke partijen, per verrekenperiode: de prijs bij tekort en bij overschot, de prijzen voor op- en afregelen, de regeltoestand en of de noodvermogensreserve is ingezet. Op te halen via de API Settlement Prices van TenneT.",
+  "frequentie": "kwartier",
+  "frequentieLabel": "per verrekenperiode van 15 minuten",
+  "formaat": "API",
+  "toegang": "account",
+  "sinds": 2019,
+  "eenheid": "EUR/MWh",
+  "laatstGecontroleerd": "2026-12-30T08:15:00+01:00",
+  "bronUrl": "https://www.tennet.eu/nl-en/grids-and-markets/transparency-data-netherlands/download-page-transparency",
+  "documentatieUrl": "https://developer.tennet.eu/specs/v1/settlement-prices",
+  "licentie": {
+    "naam": "API Gateway Service General Terms and Conditions van TenneT; geen open-datalicentie",
+    "url": "https://developer.tennet.eu/fair-use-policy/"
+  },
+  "velden": [
+    {
+      "naam": "timeInterval_start",
+      "type": "datum-tijd (UTC)",
+      "betekenis": "Begin van de verrekenperiode"
+    },
+    {
+      "naam": "timeInterval_end",
+      "type": "datum-tijd (UTC)",
+      "betekenis": "Einde van de verrekenperiode"
+    },
+    {
+      "naam": "isp",
+      "type": "tekst",
+      "betekenis": "Volgnummer van de verrekenperiode binnen de opgevraagde periode; in de CSV heet deze kolom Isp"
+    },
+    {
+      "naam": "shortage",
+      "type": "getal",
+      "betekenis": "Prijs bij een tekort aan energie; kan leeg zijn. In de CSV heet deze kolom Price Shortage"
+    },
+    {
+      "naam": "surplus",
+      "type": "getal",
+      "betekenis": "Prijs bij een overschot aan energie; kan leeg zijn. In de CSV heet deze kolom Price Surplus"
+    },
+    {
+      "naam": "dispatch_up",
+      "type": "getal",
+      "betekenis": "Prijs voor het opregelen van vermogen; kan leeg zijn. In de CSV heet deze kolom Price Dispatch Up"
+    },
+    {
+      "naam": "dispatch_down",
+      "type": "getal",
+      "betekenis": "Prijs voor het afregelen van vermogen; kan leeg zijn. In de CSV heet deze kolom Price Dispatch Down"
+    },
+    {
+      "naam": "regulation_state",
+      "type": "geheel getal",
+      "betekenis": "Code voor de regeltoestand van het net. De specificatie noemt de toegestane waarden niet; in de voorbeelden komen -1 en 1 voor"
+    },
+    {
+      "naam": "regulating_condition",
+      "type": "tekst",
+      "betekenis": "Richting van de regeling. De specificatie noemt de toegestane waarden niet; in de voorbeelden komen UP en DOWN voor"
+    },
+    {
+      "naam": "incident_reserve_up",
+      "type": "tekst",
+      "betekenis": "Of de noodvermogensreserve omhoog is ingezet, als YES of NO; kan leeg zijn"
+    },
+    {
+      "naam": "incident_reserve_down",
+      "type": "tekst",
+      "betekenis": "Of de noodvermogensreserve omlaag is ingezet, als YES of NO; kan leeg zijn"
+    },
+    {
+      "naam": "currency_Unit_name",
+      "type": "tekst",
+      "betekenis": "Valuta van de prijzen; in de voorbeelden EUR"
+    },
+    {
+      "naam": "price_Measurement_Unit_name",
+      "type": "tekst",
+      "betekenis": "Noemer van de prijzen; in de voorbeelden MWh"
+    }
+  ],
+  "beperkingen": [
+    "De API vraagt een API-sleutel in de header apikey. Die vraag je aan in het API Developer Portal van TenneT.",
+    "De algemene voorwaarden van de API Gateway zijn op 30 december 2026 gelezen in het PDF achter de fair use policy van het developerportaal, opgemaakt op 30 juli 2024.",
+    "Artikel C.4 verbiedt het verspreiden, verkopen of delen van gegevens uit de API met derden, tenzij de documentatie dat uitdrukkelijk toestaat. Artikel E.3 draagt geen rechten op de gegevens over.",
+    "Het is dus geen open-datalicentie: hergebruik door derden is niet zonder meer toegestaan.",
+    "Strakke verzoeklimieten in productie: hoogstens 1 verzoek per seconde, 5 per minuut en 25 per dag. Daarboven volgt HTTP 429 en kan TenneT de sleutels tijdelijk blokkeren.",
+    "Eén verzoek mag hoogstens een maand beslaan; de parameter date_to zegt \"maximum range is 1 month\".",
+    "Het endpoint levert JSON, XML, CSV of XLSX, te kiezen met de header Accept.",
+    "De specificatiepagina levert de volledige OpenAPI-beschrijving mee in de pagina zelf. Die is op 30 december 2026 gelezen: Aether - Settlement Prices, versie 1.5.1, op OpenAPI 3.0.3.",
+    "Daarin staat één endpoint, /publications/v1/settlement-prices, en staan alle velden hieronder als verplicht.",
+    "De resolutie staat niet met zoveel woorden in de specificatie. De voorbeelden geven punten van een kwartier met een oplopend isp-nummer; het veld frequentie volgt die voorbeelden.",
+    "Hoe snel TenneT de gegevens na afloop van een verrekenperiode publiceert, staat niet in de documentatie.",
+    "De parameters date_from en date_to vragen een datum in de vorm dd-mm-yyyy hh24:mi:ss, terwijl het antwoord tijdstippen in ISO-vorm teruggeeft.",
+    "In de CSV staan de tijdstippen in lokale tijd: de eerste twee kolommen heten Timeinterval Start Loc en End Loc en hebben geen Z, terwijl de JSON UTC met Z geeft.",
+    "Het veld informationType heeft in het JSON-antwoord de waarde SETTLEMENT_PRICES.",
+    "Het startjaar is door TenneT niet gedocumenteerd. Bij een eerdere controle van het exportportaal, op 25 november 2026, was november 2019 de oudste te kiezen periode voor Settlement prices.",
+    "Dat is een rollend venster van 84 maanden en geen begin van de reeks. Het veld sinds volgt die waarneming, maar zegt dus niet wanneer TenneT met deze publicatie begon.",
+    "Op 30 december 2026 was dat portaal opnieuw niet te bereiken: www.tennet.eu gaf HTTP 403 en publications.tennet.eu HTTP 404, ook met een browserkenmerk in het verzoek.",
+    "Het veld sinds is daardoor niet bij de bron bevestigd. Dat is de reden dat de zekerheid van dit item op laag staat, terwijl alle overige metadata uit de officiële specificatie komt."
+  ],
+  "preview": {
+    "enabled": false,
+    "weergave": "staven"
+  },
+  "prompt": {
+    "valkuilen": [
+      "De prijzen staan in EUR/MWh en kunnen negatief zijn. Filter negatieve waarden niet weg; ze horen bij een overschot op het net.",
+      "shortage en surplus zijn verrekenprijzen voor onbalans, geen marktprijs. Meng ze niet met de dataset Day-ahead prijzen NL.",
+      "Alle prijsvelden kunnen leeg zijn. Reken niet met een lege waarde als nul.",
+      "Vraag je CSV op, dan staan de tijdstippen in lokale tijd en heten de kolommen anders dan in de JSON. Lees de kopregel in plaats van op positie te werken.",
+      "regulation_state is een code en geen prijs of vermogen. Welke waarden er bestaan staat niet in de documentatie.",
+      "Een verzoek mag hoogstens een maand beslaan en er mogen er maar 25 per dag. Een heel jaar ophalen kost dus twaalf verzoeken; plan dat in plaats van per dag te pollen."
+    ]
+  },
+  "zekerheid": "laag"
+}
