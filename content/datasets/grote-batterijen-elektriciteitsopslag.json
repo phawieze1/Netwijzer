@@ -1,0 +1,94 @@
+{
+  "slug": "grote-batterijen-elektriciteitsopslag",
+  "naam": "Grote batterijen voor opslag van elektriciteit",
+  "leverancier": "cbs-statline",
+  "thema": "net",
+  "beschrijving": "Aantal, vermogen en opslagcapaciteit van batterijsystemen in Nederland met een opslagcapaciteit van meer dan 1 MWh, plus de bruto productie, het eigen verbruik en de elektriciteit die is ingezet om op te laden. Uit te splitsen naar drie grootteklassen. StatLine-tabel 85929NED, op te halen via de open OData-API van CBS.",
+  "frequentie": "jaar",
+  "formaat": "API",
+  "toegang": "open",
+  "sinds": 2022,
+  "eenheid": "MWh",
+  "laatstBijgewerkt": "2026-10-08",
+  "laatstGecontroleerd": "2026-12-30T08:15:00+01:00",
+  "bronUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/85929NED",
+  "documentatieUrl": "https://www.cbs.nl/nl-nl/onze-diensten/open-data/statline-als-open-data",
+  "licentie": {
+    "naam": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.nl"
+  },
+  "velden": [
+    {
+      "naam": "GrootteklasseInOpslagcapaciteit",
+      "type": "tekst",
+      "betekenis": "Code van de grootteklasse: T001683 voor alle klassen samen, A052697 voor meer dan 1 tot en met 10 MWh, A052698 voor meer dan 10 tot en met 100 MWh en A052699 voor meer dan 100 MWh"
+    },
+    {
+      "naam": "Perioden",
+      "type": "tekst",
+      "betekenis": "Periodecode van het verslagjaar, bijvoorbeeld 2025JJ00 voor het jaar 2025"
+    },
+    {
+      "naam": "BatterijenAantalSystemen_1",
+      "type": "geheel getal",
+      "betekenis": "Aantal batterijsystemen aan het einde van het verslagjaar, geteld als projecten op een aparte locatie"
+    },
+    {
+      "naam": "BatterijenVermogen_2",
+      "type": "getal",
+      "betekenis": "Vermogen in MW: de hoeveelheid elektriciteit die maximaal per tijdseenheid geleverd kan worden, stand aan het einde van het verslagjaar"
+    },
+    {
+      "naam": "BatterijenCapaciteit_3",
+      "type": "getal",
+      "betekenis": "Opslagcapaciteit in MWh: hoeveel elektriciteit maximaal kan worden opgeslagen, stand aan het einde van het verslagjaar"
+    },
+    {
+      "naam": "BatterijenBrutoProductie_4",
+      "type": "getal",
+      "betekenis": "Bruto productie in duizend kWh over het hele verslagjaar: de ontladen elektriciteit op gelijkstroomniveau, inclusief eigen verbruik en verliezen"
+    },
+    {
+      "naam": "BatterijenEigenVerbruik_5",
+      "type": "getal",
+      "betekenis": "Eigen verbruik in duizend kWh over het hele verslagjaar, voor ondersteunende processen zoals temperatuurregeling, regeltechniek en spanningsconversie"
+    },
+    {
+      "naam": "BatterijenInzetVoorOpladen_6",
+      "type": "getal",
+      "betekenis": "Elektriciteit in duizend kWh die over het hele verslagjaar is gebruikt om op te laden, gemeten op gelijkstroomniveau"
+    }
+  ],
+  "beperkingen": [
+    "Gegevens beschikbaar vanaf 2022. De cijfers over 2022 tot en met 2024 zijn definitief, de cijfers over 2025 zijn voorlopig.",
+    "De tabel is op 8 oktober 2026 geactualiseerd; toen zijn de cijfers over 2025 toegevoegd.",
+    "CBS noemt als ritme: nader voorlopige cijfers in september van het eerste jaar na het verslagjaar, definitieve cijfers in november van het tweede jaar erna.",
+    "Alleen batterijsystemen met een opslagcapaciteit van meer dan 1 MWh tellen mee. Kleinere batterijen, zoals thuisbatterijen, staan er niet in.",
+    "Het aantal systemen telt projecten op een aparte locatie. Eén project kan meerdere batterijen of containers met batterijen op dezelfde locatie omvatten.",
+    "Vermogen en capaciteit zijn een stand aan het einde van het verslagjaar. Bruto productie, eigen verbruik en inzet voor opladen zijn sommen over het hele jaar.",
+    "CBS stelde de inventarisatie samen uit onder meer de projectenlijst van Energy Storage NL en een projectoverzicht van TenneT, aangevuld met andere publieke bronnen.",
+    "Productie, eigen verbruik en inzet komen uit een enquête onder beheerders en eigenaren. Die dekte 85 procent van de geïnstalleerde capaciteit, met 100 procent respons; de overige 15 procent is geschat.",
+    "CBS noemt die drie cijfers daarom zelf relatief onzeker.",
+    "De verliezen in het batterijproces zelf, zoals zelfontlading, worden niet uitgevraagd. Ze zijn te berekenen als het verschil tussen de inzet voor opladen en de bruto productie.",
+    "In deze tabel staat een lege cel ook voor nihil, niet alleen voor een cijfer dat op logische gronden niet kan voorkomen.",
+    "CBS noemt op de pagina StatLine als open data zelf geen licentie. De copyrightpagina van CBS doet dat wel: tenzij anders vermeld geldt Creative Commons Naamsvermelding 4.0, met het CBS als bron.",
+    "De tabeltoelichting zelf zegt het in eigen woorden: verveelvoudiging is toegestaan, mits het CBS als bron wordt vermeld.",
+    "CBS begon deze statistiek omdat een geactualiseerde EU-verordening over energiestatistieken een statistiek over batterijsystemen groter dan 1 MWh voorschrijft.",
+    "Titel, periode, frequentie, toelichting, velden en eenheden zijn op 30 december 2026 rechtstreeks uit de OData-tabel van CBS gelezen (TableInfos en DataProperties van 85929NED)."
+  ],
+  "preview": {
+    "enabled": true,
+    "weergave": "staven"
+  },
+  "prompt": {
+    "valkuilen": [
+      "Vermogen (MW) en opslagcapaciteit (MWh) zijn twee verschillende grootheden. Vergelijk ze niet met elkaar en tel ze niet op.",
+      "De grootteklasse T001683 is het totaal. Tel die niet bij de drie losse klassen op, want dan telt u dubbel.",
+      "Productie, eigen verbruik en inzet staan in duizend kWh, terwijl vermogen in MW en capaciteit in MWh staat. Reken om voordat u ze combineert.",
+      "De bruto productie is gemeten op gelijkstroomniveau en is inclusief eigen verbruik en verliezen. Dat is niet hetzelfde als wat de batterij aan het net levert.",
+      "Het laatste verslagjaar is voorlopig. Behandel dat cijfer niet als definitief en vergelijk het niet zonder meer met de definitieve jaren.",
+      "Een lege cel betekent in deze tabel ook nihil. Lees leeg dus niet automatisch als ontbrekend."
+    ]
+  },
+  "zekerheid": "hoog"
+}
